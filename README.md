@@ -2,26 +2,35 @@
 Hi there! I'm L.Elaine U.Cawas 👋
 
 Target Role: Remote Tier 1 SOC Analyst
+
+
 Welcome to my security operations portfolio! I’m making the leap into cybersecurity after 8+ years in data systems, public health surveillance reporting, and compliance operations. Along the way, I developed a deep appreciation for clean documentation, careful verification, and knowing when to escalate an issue—habits that carry straight into defensive security.
 I hold CompTIA Security+ and have completed training through the Google Cybersecurity and Cisco Cyber Defense Analyst programs. Right now, I’m focused on sharpening my hands-on alert triage, log analysis, and incident response skills.
+
 
 Certifications
 
 • CompTIA Security+ (SY0-701) — Nov 2026
+
 • Certified SOC Analyst Examination Certificate — TCL Cyber Ledger (Score: 960/1000)
+
 • Cisco Networking Academy: Cyber Defense Analyst Career Path
+
 • Google Cybersecurity Professional Certificate** — [View Course Verification Links](./credentials.md)
+
 • Google IT Support Professional Certificate** — [View Course Verification Links](./credentials.md)
+
 • Cisco Networking Academy: Computer Hardware Basics & Hardware Upgrade Support
+
 
 Projects (In Progress)
 
 Here is what I am currently building and documenting:
 
 
+
 Resume & Contact
 
 Thanks for stopping by! Feel free to review my resume or connect with me if you're hiring for remote Tier 1 SOC roles or want to talk shop about defensive security:
-• Resume: View My Resume
 • LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/l-e-u-1576b0413/)
 • Email: elaine.u.c.affiliates@gmail.com
