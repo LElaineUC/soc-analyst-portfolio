@@ -30,6 +30,7 @@ Here is what I am currently building and documenting:
 
 *Completed
 
+[01 - Windows Failed Logon Analysis (Event ID 4625)](./01-failed-logon-analysis/README.md):** Simulated failed SMB/IPC$ authentication attempts on Windows 11 and investigated Event ID 4625 logs using Event Viewer and PowerShell (`Get-WinEvent`) to identify brute-force and password-spraying indicators.
 
 *In Progress
 
