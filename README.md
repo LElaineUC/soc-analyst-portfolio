@@ -23,9 +23,17 @@ Certifications
 • Cisco Networking Academy: Computer Hardware Basics & Hardware Upgrade Support
 
 
-Projects (In Progress)
+Projects 
 
 Here is what I am currently building and documenting:
+
+
+*Completed
+
+
+*In Progress
+
+
 
 
 
