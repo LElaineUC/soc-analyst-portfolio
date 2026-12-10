@@ -4,7 +4,7 @@ Hi there! I'm L.Elaine U.Cawas 👋
 Target Role: Remote Tier 1 SOC Analyst
 
 
-Welcome to my security operations portfolio! I’m making the leap into cybersecurity after 8+ years in data systems, public health surveillance reporting, and compliance operations. Along the way, I developed a deep appreciation for clean documentation, careful verification, and knowing when to escalate an issue—habits that carry straight into defensive security.
+Welcome to my security operations portfolio! I’m making the leap into cybersecurity after 8+ years in healthcare data systems, public health surveillance reporting, and compliance operations. Along the way, I developed a deep appreciation for clean documentation, careful verification, and knowing when to escalate an issue—habits that carry straight into defensive security.
 I hold CompTIA Security+ and have completed training through the Google Cybersecurity and Cisco Cyber Defense Analyst programs. Right now, I’m focused on sharpening my hands-on alert triage, log analysis, and incident response skills.
 
 
