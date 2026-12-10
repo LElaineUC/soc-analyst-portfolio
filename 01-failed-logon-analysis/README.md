@@ -1,7 +1,7 @@
 # Failed Logon Analysis (Windows Event ID 4625)
 
 ## Objective
-Simulate, detect, and triage failed authentication attempts (`Event ID 4625`) on a Windows 11 endpoint using both Event Viewer and PowerShell, establishing a baseline for identifying brute-force and password-spraying patterns.
+Simulate, detect, and triage failed authentication attempts (`Event ID 4625`) on a Windows 11 endpoint using both Event Viewer and PowerShell, practicing recognition of brute-force and password-spraying patterns.
 
 ---
 
@@ -9,10 +9,10 @@ Simulate, detect, and triage failed authentication attempts (`Event ID 4625`) on
 To safely generate authentication telemetry without risking an account lockout on my primary profile, I used an elevated Command Prompt on my local Windows 11 workstation to attempt SMB/IPC$ connections with non-existent test accounts:
 
 ```cmd
-net use \\localhost\IPC\$ /user:fakeuser1 WrongPass123
-net use \\localhost\IPC\$ /user:fakeuser2 WrongPass123
-net use \\localhost\IPC\$ /user:admin_test WrongPass123
-net use \\localhost\IPC\$ /user:svc_backup WrongPass123
+net use \\localhost\IPC$ /user:fakeuser1 WrongPass123
+net use \\localhost\IPC$ /user:fakeuser2 WrongPass123
+net use \\localhost\IPC$ /user:admin_test WrongPass123
+net use \\localhost\IPC$ /user:svc_backup WrongPass123
 ```
 
 ---
@@ -41,6 +41,8 @@ Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625} | Select-Object Tim
 
 ![PowerShell Get-WinEvent Total Count Output](./screenshots/03-powershell-query-2.png)
 
+
+
 ---
 
 ## Findings
@@ -52,6 +54,10 @@ Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625} | Select-Object Tim
 * **Authentication Protocol:** `NTLM` (`NtLmSsp`)
 * **Source Network Address:** `::1` (IPv6 Loopback / Localhost)
 
+
+* **Remarks: The remaining 245 events were not investigated in this run; grouping them by account, logon type, and source is my next step.
+
+  
 ---
 
 ## What a Brute-Force Pattern Would Look Like
@@ -66,7 +72,7 @@ While these events were benign local tests, an actual credential attack in a pro
 ---
 
 ## What I Would Escalate and Why
-As a Tier 1 SOC Analyst, I would **close this specific lab activity as benign/expected** because the source address is loopback (`::1`) and matches authorized testing. However, I would immediately **escalate to Tier 2 / Incident Response** if production logs showed:
+In a Tier 1 SOC role, I would **close this specific lab activity as benign/expected** because the source address is loopback (`::1`) and matches authorized testing. However, I would immediately **escalate to Tier 2 / Incident Response** if production logs showed:
 1. **Compromise Confirmation (`4625` -> `4624`):** A spike of failed logons followed by a successful logon (`Event ID 4624`) from an unrecognized or external IP, which indicates active unauthorized access.
 2. **Privileged or Service Account Targeting:** Repeated failed logons against Domain Admins, local `Administrator`, or critical service accounts (`svc_*`), which carry high blast-radius risk.
 3. **Lateral Movement Indicators:** Internal workstations generating `Logon Type 3` (Network) or `Logon Type 10` (RemoteInteractive/RDP) failures across multiple internal hosts.
@@ -74,5 +80,13 @@ As a Tier 1 SOC Analyst, I would **close this specific lab activity as benign/ex
 ---
 
 ## What I'd Do Next
-* **SIEM Ingestion & Alerting:** Ingest Windows Security Event Logs into a SIEM such as **Splunk** or **Wazuh** and build a correlation rule alerting on `>5` failed logons (`Event ID 4625`) from a single source within 60 seconds.
+* **SIEM Ingestion & Alerting:** Ingest Windows Security Event Logs into a SIEM such as **Splunk** and build a correlation rule alerting on `>5` failed logons (`Event ID 4625`) from a single source within 60 seconds.
 * **Account Lockout Correlation:** Pair `Event ID 4625` monitoring with `Event ID 4740` (User Account Locked Out) to track whether brute-force attempts are causing denial-of-service lockouts for legitimate users.
+
+
+## Limitations
+* single machine
+* simulated activity with non-existent accounts
+* manual analysis with no SIEM yet
+* no production baseline
+* 
