@@ -10,8 +10,8 @@ Certifications
 • CompTIA Security+ (SY0-701) — Nov 2026
 • Certified SOC Analyst Examination Certificate — TCL Cyber Ledger (Score: 960/1000)
 • Cisco Networking Academy: Cyber Defense Analyst Career Path
-• Google Cybersecurity Professional Certificate
-• Google IT Support Professional Certificate
+• Google Cybersecurity Professional Certificate** — [View Course Verification Links](./credentials.md)
+• Google IT Support Professional Certificate** — [View Course Verification Links](./credentials.md)
 • Cisco Networking Academy: Computer Hardware Basics & Hardware Upgrade Support
 
 Projects (In Progress)
