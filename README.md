@@ -8,7 +8,7 @@ Welcome to my security operations portfolio! I’m making the leap into cybersec
 I hold CompTIA Security+ and have completed training through the Google Cybersecurity and Cisco Cyber Defense Analyst programs. Right now, I’m focused on sharpening my hands-on alert triage, log analysis, and incident response skills.
 
 
-Certifications
+CERTIFICATIONS
 
 • CompTIA Security+ (SY0-701) — Nov 2026
 
@@ -23,7 +23,7 @@ Certifications
 • Cisco Networking Academy: Computer Hardware Basics & Hardware Upgrade Support
 
 
-Projects 
+PROJECTS
 
 Here is what I am currently building and documenting:
 
@@ -37,7 +37,7 @@ Here is what I am currently building and documenting:
 
 
 
-Resume & Contact
+RESUME & CONTACT
 
 Thanks for stopping by! Feel free to review my resume or connect with me if you're hiring for remote Tier 1 SOC roles or want to talk shop about defensive security:
 • LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/l-e-u-1576b0413/)
