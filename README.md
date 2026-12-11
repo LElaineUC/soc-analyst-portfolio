@@ -34,6 +34,7 @@ Here is what I am currently building and documenting:
 
 [02 - Phishing Email Triage & IOC Investigation](./02-phishing-email-triage/README.md):** Triaged a credential-harvesting phishing lure by analyzing SMTP headers and SPF/DKIM/DMARC records in MXToolbox, decoding and defanging Base64 URLs in CyberChef, verifying Tor exit node reputation (`15/92`) in VirusTotal, and mapping tactics to MITRE ATT&CK (`T1566.002`).
 
+[03 - Network Traffic & Suspicious DNS/HTTP Packet Analysis](./03-wireshark-traffic-analysis/README.md):** Completed Wireshark lab examining live network captures to benchmark healthy DNS, TCP, and HTTP communications and highlight key traffic anomalies associated with Command-and-Control (C2) activity.
 
 *In Progress
 
