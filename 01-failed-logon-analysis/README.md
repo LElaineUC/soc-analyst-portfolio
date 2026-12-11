@@ -89,4 +89,4 @@ In a Tier 1 SOC role, I would **close this specific lab activity as benign/expec
 * simulated activity with non-existent accounts
 * manual analysis with no SIEM yet
 * no production baseline
-* 
+  
