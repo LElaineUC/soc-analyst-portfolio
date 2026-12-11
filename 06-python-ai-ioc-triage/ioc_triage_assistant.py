@@ -4,8 +4,8 @@ import requests
 
 # --- CONFIGURATION ---
 # Replace with placeholders BEFORE uploading to GitHub!
-VT_API_KEY = os.getenv("VT_API_KEY", "0f3fe996db96d9929c4ff6b72d6992d5824077aba20b1a597fb809ad00376825")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6IfjaqRicaaTTsr5Vg0WINewjMUvctO_OqGC2JyNjcivw")
+VT_API_KEY = os.getenv("VT_API_KEY", "INSERT_OWN_VIRUSTOTAL_API_KEY_HERE")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "INSERT_OWN_GEMINI_API_KEY_HERE")
 
 INPUT_FILE = "suspicious_ips.txt"
 OUTPUT_REPORT = "triage_report.md"
