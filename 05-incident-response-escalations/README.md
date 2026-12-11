@@ -29,9 +29,9 @@ Simulated an end-to-end Tier 1 SOC investigation and escalation workflow for a s
 ### 2. Threat Intelligence Verification
 Queried the external login IP (`185.220.101.45`) across open-source threat intelligence platforms, confirming it is a known **Tor Exit Node** repeatedly reported for credential stuffing and unauthorized access:
 
-![AbuseIPDB Reputation Check](screenshots/01-abuseipdb-reputation.png)
+![AbuseIPDB Reputation Check](01-abuseipdb-reputation.png)
 
-![VirusTotal IP Analysis](screenshots/02-virustotal-ip-check.png)
+![VirusTotal IP Analysis](02-virustotal-ip-check.png)
 
 ---
 
@@ -40,7 +40,7 @@ Following our internal [Tier 1 Triage Playbook](SOC-TRIAGE-PLAYBOOK.md), the ale
 1. Post-compromise mailbox manipulation (`New-InboxRule`) confirmed active attacker persistence.
 2. The targeted user holds access privileges to sensitive patient billing and medical records.
 
-![SOC Escalation Workflow](screenshots/03-escalation-workflow-diagram.png)
+![SOC Escalation Workflow](/03-escalation-workflow-diagram.png.png)
 
 ---
 
