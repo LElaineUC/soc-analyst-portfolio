@@ -36,9 +36,9 @@ Here is what I am currently building and documenting:
 
 [03 - Network Traffic & Suspicious DNS/HTTP Packet Analysis](./03-wireshark-traffic-analysis/README.md):** Completed Wireshark lab examining live network captures to benchmark healthy DNS, TCP, and HTTP communications and highlight key traffic anomalies associated with Command-and-Control (C2) activity.
 
-[04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation:](/05-incident-response-escalations/README.md):** Ingested Windows endpoint process (`Event ID 4688`) and authentication (`Event ID 4625`) telemetry into Splunk Enterprise, tuned SPL queries to filter out routine administrative false positives, decoded a Base64 TCP reverse-shell payload in CyberChef, and correlated a multi-stage spearphishing-to-lateral-movement attack chain mapped to MITRE ATT&CK (`T1566.001`, `T1059.001`, `T1021.002`).
+[04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation](/04-siem-log-correlation/README.md):** Ingested Windows endpoint process (`Event ID 4688`) and authentication (`Event ID 4625`) telemetry into Splunk Enterprise, tuned SPL queries to filter out routine administrative false positives, decoded a Base64 TCP reverse-shell payload in CyberChef, and correlated a multi-stage spearphishing-to-lateral-movement attack chain mapped to MITRE ATT&CK (`T1566.001`, `T1059.001`, `T1021.002`).
 
-[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation:](./04-siem-log-correlation/README.md):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
+[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation](./04-siem-log-correlation/README.md):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
 *In Progress
 
 
