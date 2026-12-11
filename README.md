@@ -32,6 +32,9 @@ Here is what I am currently building and documenting:
 
 [01 - Windows Failed Logon Analysis (Event ID 4625)](./01-failed-logon-analysis/README.md):** Simulated failed SMB/IPC$ authentication attempts on Windows 11 and investigated Event ID 4625 logs using Event Viewer and PowerShell (`Get-WinEvent`) to identify brute-force and password-spraying indicators.
 
+[02 - Phishing Email Triage & IOC Investigation](./02-phishing-email-triage/README.md):** Triaged a credential-harvesting phishing lure by analyzing SMTP headers and SPF/DKIM/DMARC records in MXToolbox, decoding and defanging Base64 URLs in CyberChef, verifying Tor exit node reputation (`15/92`) in VirusTotal, and mapping tactics to MITRE ATT&CK (`T1566.002`).
+
+
 *In Progress
 
 
@@ -41,5 +44,7 @@ Here is what I am currently building and documenting:
 RESUME & CONTACT
 
 Thanks for stopping by! Feel free to review my resume or connect with me if you're hiring for remote Tier 1 SOC roles or want to talk shop about defensive security:
+
 • LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/l-e-u-1576b0413/)
+
 • Email: elaine.u.c.affiliates@gmail.com
