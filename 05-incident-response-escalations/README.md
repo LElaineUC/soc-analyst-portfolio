@@ -40,7 +40,7 @@ Following our internal [Tier 1 Triage Playbook](SOC-TRIAGE-PLAYBOOK.md), the ale
 1. Post-compromise mailbox manipulation (`New-InboxRule`) confirmed active attacker persistence.
 2. The targeted user holds access privileges to sensitive patient billing and medical records.
 
-![SOC Escalation Workflow](/03-escalation-workflow-diagram.png.png)
+![SOC Escalation Workflow](03-escalation-workflow-diagram.png.png)
 
 ---
 
