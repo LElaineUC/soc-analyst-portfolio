@@ -38,7 +38,11 @@ Here is what I am currently building and documenting:
 
 [04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation](/04-siem-log-correlation/README.md):** Ingested Windows endpoint process (`Event ID 4688`) and authentication (`Event ID 4625`) telemetry into Splunk Enterprise, tuned SPL queries to filter out routine administrative false positives, decoded a Base64 TCP reverse-shell payload in CyberChef, and correlated a multi-stage spearphishing-to-lateral-movement attack chain mapped to MITRE ATT&CK (`T1566.001`, `T1059.001`, `T1021.002`).
 
-[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation](./04-siem-log-correlation/README.md):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
+[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation](./05-incident-response-escalations/README.md):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
+
+[06 - Automated Python & AI IOC Enrichment Triage Assistant](06-python-ai-ioc-triage/README.md):** Built a Python CLI tool integrating the VirusTotal API v3 and Google Gemini API to automate bulk IP reputation enrichment, handle API rate limits, and generate standardized Tier 1 SOC ticket summaries in Markdown.
+
+
 *In Progress
 
 
