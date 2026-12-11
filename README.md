@@ -36,6 +36,9 @@ Here is what I am currently building and documenting:
 
 [03 - Network Traffic & Suspicious DNS/HTTP Packet Analysis](./03-wireshark-traffic-analysis/README.md):** Completed Wireshark lab examining live network captures to benchmark healthy DNS, TCP, and HTTP communications and highlight key traffic anomalies associated with Command-and-Control (C2) activity.
 
+[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation:](/05-incident-response-escalations/README.MD):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
+
+
 *In Progress
 
 
