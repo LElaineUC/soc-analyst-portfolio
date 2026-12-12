@@ -1,6 +1,6 @@
 # 04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation (Splunk SPL)
 
-> **Data note:** `windows_endpoint_logs.csv` is a small **synthetic** dataset of 11 Windows events, [created by me / generated with AI assistance and reviewed by me], designed to mimic a Word-to-PowerShell attack. Hostnames, users, and IPs are illustrative. `185.220.101[.]45` sits in a public range I used for practice and isn't claimed to be real attacker infrastructure.
+> **Data note:** `windows_endpoint_logs.csv` is a small **synthetic** dataset of 11 Windows events, [created by me], designed to mimic a Word-to-PowerShell attack. Hostnames, users, and IPs are illustrative. `185.220.101[.]45` sits in a public range I used for practice and isn't claimed to be real attacker infrastructure.
 
 ## Objective
 Practice SIEM triage in a local **Splunk Enterprise** install: baseline PowerShell activity, tune out routine administrative noise, decode an obfuscated command, and correlate surrounding events into a timeline mapped to MITRE ATT&CK.
