@@ -47,7 +47,7 @@ Decoded the Base64 string in the email body (`aHR0cDovL21pY3Iwc29mdC1zZWMtdXBkYX
 ---
 
 ### 3. IP Reputation (VirusTotal)
-Looked up the sending IP in VirusTotal (as of [date you ran it]):
+Looked up the sending IP in VirusTotal (as of DEC/11/2026):
 * **Detections:** 15/92 vendors flagged it as malicious or suspicious
 * **Network:** AS 60729 (Stiftung Erneuerbare Freiheit), Germany, RIPE NCC
 * **Tags:** `tor`, `suspicious-udp`
