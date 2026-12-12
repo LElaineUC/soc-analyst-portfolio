@@ -22,7 +22,7 @@ python make_sample_log.py
 python failed_logon_ioc_triage.py
 ```
 
-## Results ([date])
+## Results (DEC/12/2026)
 * Parsed [38] failed and [26] successful logons, [0] skipped lines
 * Flagged: `185.220.101[.]45` (password spraying, [8] accounts, Tor exit: [Yes]); `45.33.32[.]156` (brute force on `admin`, successful logon followed: [YES])
 
