@@ -5,7 +5,7 @@
 | Ticket | Details |
 |---|---|
 | **Ticket ID** | PHISH-SIM-001 |
-| **Date** | DEC/12/2026 |
+| **Date** | DEC/11/2026 |
 | **Analyst** | Liza Cawas |
 | **Status** | Simulated; escalation decision documented below |
 
