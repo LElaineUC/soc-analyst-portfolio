@@ -18,9 +18,15 @@ Authorship note: written by me as a portfolio exercise, modeled on common accoun
    
 
 ## 3. Tier 1 -> Tier 2 Escalation Criteria
-Escalate immediately to **Tier 2 Incident Response** (and notify the **Data Privacy Officer / Compliance Team** if regulated healthcare or employee records are exposed) when **any** of the following conditions are met:
+**Escalate immediately to **Tier 2 Incident Response** (and notify the **Data Privacy Officer / Compliance Team** if regulated healthcare or employee records are exposed) when **any** of the following conditions are met:
 * Anomalous login originates from a high-risk/Tor IP and is followed by mailbox rule manipulation.
 * The compromised account belongs to an executive, IT administrator, or healthcare/compliance records custodian.
 * Evidence indicates potential unauthorized access to PII/PHI (triggering regulatory breach-notification clocks such as the **Philippine Data Privacy Act of 2012 [RA 10173]** or **HIPAA**).
 
-## Close as false positive when: the IP is a known corporate VPN or approved travel, the user confirms the sign-in out of band, MFA was satisfied from a registered device, and there are no new inbox rules, MFA changes, or bulk downloads. Document the evidence before closing.
+**Close as **false positive** when: 
+* the IP is a known corporate VPN or approved travel.
+* the user confirms the sign-in out of band.
+* MFA was satisfied from a registered device.
+* there are no new inbox rules, MFA changes, or bulk downloads
+
+## IMPORTANT: Document the evidence before closing.
