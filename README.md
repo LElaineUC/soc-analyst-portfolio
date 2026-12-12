@@ -1,58 +1,59 @@
 # soc-analyst-portfolio
-Hi there! I'm L.Elaine U.Cawas 👋
 
-Target Role: Remote Tier 1 SOC Analyst
+Hi there! I'm Liza Elaine U. Cawas 👋
 
+**Target role:** Remote Tier 1 SOC Analyst
 
-Welcome to my security operations portfolio! I’m making the leap into cybersecurity after 8+ years in healthcare data systems, public health surveillance reporting, and compliance operations. Along the way, I developed a deep appreciation for clean documentation, careful verification, and knowing when to escalate an issue—habits that carry straight into defensive security.
-I hold CompTIA Security+ and have completed training through the Google Cybersecurity and Cisco Cyber Defense Analyst programs. Right now, I’m focused on sharpening my hands-on alert triage, log analysis, and incident response skills.
+Welcome to my security operations portfolio! I'm making the leap into cybersecurity after 8+ years in healthcare data systems, public health surveillance reporting, and compliance operations. Along the way I developed a deep appreciation for clean documentation, careful verification, and knowing when to escalate an issue, habits that carry straight into defensive security.
 
+I hold CompTIA Security+ and have completed the Google Cybersecurity and Cisco Cyber Defense Analyst programs. Right now I'm focused on sharpening my hands-on alert triage, log analysis, and incident response skills.
 
-CERTIFICATIONS
+---
 
-• CompTIA Security+ (SY0-701) — Nov 2026
+## Certifications
 
-• Certified SOC Analyst Examination Certificate — TCL Cyber Ledger (Score: 960/1000)
+* CompTIA Security+ (SY0-701), Nov 2026
+* Certified SOC Analyst Examination Certificate, TCL Cyber Ledger (Score: 960/1000)
+* Cisco Networking Academy: Cyber Defense Analyst Career Path
+* Cisco Networking Academy: Computer Hardware Basics; Hardware & Upgrade Support
+* Google Cybersecurity Professional Certificate ([course verification links](./credentials.md))
+* Google IT Support Professional Certificate ([course verification links](./credentials.md))
 
-• Cisco Networking Academy: Cyber Defense Analyst Career Path
+---
 
-• Google Cybersecurity Professional Certificate** — [View Course Verification Links](./credentials.md)
+## Projects
 
-• Google IT Support Professional Certificate** — [View Course Verification Links](./credentials.md)
+> **About these projects:** Each one is a lab exercise done on my own machine or with synthetic data. None come from real incidents or employer systems. Where AI tools helped, the project says so.
 
-• Cisco Networking Academy: Computer Hardware Basics & Hardware Upgrade Support
+1. **[01 - Windows Failed Logon Analysis (Event ID 4625)](./01-failed-logon-analysis/README.md)**
+   Generated failed network logons with non-existent accounts on my Windows 11 machine, investigated Event ID 4625 in Event Viewer and PowerShell (`Get-WinEvent`), and documented brute-force and password-spraying indicators and escalation criteria.
 
+2. **[02 - Phishing Email Triage & IOC Investigation](./02-phishing-email-triage/README.md)**
+   Triaged a simulated phishing email: checked headers and SPF/DKIM/DMARC in MXToolbox, decoded and defanged a Base64 URL in CyberChef, checked the sending IP in VirusTotal (15/92 vendors), and mapped it to MITRE ATT&CK T1566.002.
 
-PROJECTS
+3. **[03 - Network Traffic Baseline: DNS, TCP Handshake & HTTP (Wireshark)](./03-wireshark-traffic-analysis/README.md)**
+   Captured baseline DNS, TCP connection setup, and plaintext HTTP traffic on my own machine, and documented common indicators of C2 beaconing for comparison.
 
-Here is what I am currently building and documenting:
+4. **[04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation (Splunk)](./04-siem-log-correlation/README.md)**
+   Used a synthetic 11-event Windows dataset in Splunk to tune an SPL search from 4 PowerShell results to 1, decoded a Base64 payload in CyberChef, and built an ATT&CK-mapped timeline (T1059.001, T1021.002 attempted) from Office-spawned PowerShell to attempted SMB lateral movement.
 
+5. **[05 - Incident Response Triage, Escalation & Compliance (Simulated)](./05-incident-response-escalations/README.md)**
+   Wrote a Tier 1 account-takeover playbook and a simulated incident ticket (`INC-2026-0842`): enriched a Tor exit IP in AbuseIPDB and VirusTotal, documented containment and a Tier 2 handoff, and summarized RA 10173, HIPAA, and NIST SP 800-61 Rev. 3 breach-assessment considerations.
 
-*Completed
+6. **[06 - Failed-Logon Log Parsing & IOC Enrichment (Python)](./06-log-parsing-ioc-enrichment/README.md)**
+   Built a Python tool (developed with AI assistance) that parses authentication logs with regex, flags brute-force and password-spraying sources with a 60-second sliding window, enriches IPs through a public geolocation API and the Tor exit list, and generates Markdown tickets, with a documented, human-reviewed AI-assisted drafting step.
 
-[01 - Windows Failed Logon Analysis (Event ID 4625)](./01-failed-logon-analysis/README.md):** Simulated failed SMB/IPC$ authentication attempts on Windows 11 and investigated Event ID 4625 logs using Event Viewer and PowerShell (`Get-WinEvent`) to identify brute-force and password-spraying indicators.
+---
 
-[02 - Phishing Email Triage & IOC Investigation](./02-phishing-email-triage/README.md):** Triaged a credential-harvesting phishing lure by analyzing SMTP headers and SPF/DKIM/DMARC records in MXToolbox, decoding and defanging Base64 URLs in CyberChef, verifying Tor exit node reputation (`15/92`) in VirusTotal, and mapping tactics to MITRE ATT&CK (`T1566.002`).
+## Tools Used in These Projects
+Event Viewer, PowerShell, Wireshark, Splunk Enterprise (SPL), CyberChef, MXToolbox, VirusTotal, AbuseIPDB, Python, MITRE ATT&CK.
 
-[03 - Network Traffic & Suspicious DNS/HTTP Packet Analysis](./03-wireshark-traffic-analysis/README.md):** Completed Wireshark lab examining live network captures to benchmark healthy DNS, TCP, and HTTP communications and highlight key traffic anomalies associated with Command-and-Control (C2) activity.
+---
 
-[04 - SIEM Log Analysis, False-Positive Tuning & Event Correlation](/04-siem-log-correlation/README.md):** Ingested Windows endpoint process (`Event ID 4688`) and authentication (`Event ID 4625`) telemetry into Splunk Enterprise, tuned SPL queries to filter out routine administrative false positives, decoded a Base64 TCP reverse-shell payload in CyberChef, and correlated a multi-stage spearphishing-to-lateral-movement attack chain mapped to MITRE ATT&CK (`T1566.001`, `T1059.001`, `T1021.002`).
+## Contact
 
-[05 - Incident Response Triage, Escalation Workflow & Compliance Documentation](./05-incident-response-escalations/README.md):** Authored an end-to-end Tier 1 SOC incident ticket (`INC-2026-0842`) and standard operating playbook for a simulated healthcare Business Email Compromise (BEC), incorporating IOC enrichment (AbuseIPDB, VirusTotal), session containment, Tier 2 escalation notes, and regulatory breach-assessment protocols (RA 10173, HIPAA, NIST SP 800-61).
+I'm looking for a remote Tier 1 SOC role and happy to talk shop about defensive security.
 
-[06 - Automated Python & AI IOC Enrichment Triage Assistant](06-python-ai-ioc-triage/README.md):** Built a Python CLI tool integrating the VirusTotal API v3 and Google Gemini API to automate bulk IP reputation enrichment, handle API rate limits, and generate standardized Tier 1 SOC ticket summaries in Markdown.
-
-
-*In Progress
-
-
-
-
-
-RESUME & CONTACT
-
-Thanks for stopping by! Feel free to review my resume or connect with me if you're hiring for remote Tier 1 SOC roles or want to talk shop about defensive security:
-
-• LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/l-e-u-1576b0413/)
-
-• Email: elaine.u.c.affiliates@gmail.com
+* LinkedIn: [linkedin.com/in/le-ucawas-1576b0413](https://www.linkedin.com/in/le-ucawas-1576b0413)
+* Email: lizacawas@gmail.com
+* Resume: available on request
