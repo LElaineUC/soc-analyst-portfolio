@@ -30,8 +30,6 @@ python failed_logon_ioc_triage.py
 ![Script run](screenshots/02-script-run.png)
 ![Report](screenshots/03-triage-report.png)
 
-## What I Learned
-[Two or three honest sentences from notes.txt: errors you hit, what you fixed, and one thing the AI got wrong.]
 
 ## Limitations
 * Synthetic data, one log format, fixed thresholds
