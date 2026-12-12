@@ -9,7 +9,7 @@ Capture and analyze live network traffic in **Wireshark** to establish a baselin
 * **Tool Used:** Wireshark (v4.x with Npcap driver on Windows 11)
 * **Interface:** Wi-Fi
 * **Total Packets Captured:** `2,300` packets
-* **Target Endpoints Tested:** `http://httpbin.org` (unencrypted HTTP baseline) and `https://wikipedia.org` (DNS & encrypted TLS/HTTPS baseline)
+* **Target Endpoints Tested:** `http://httpbin.org` (unencrypted HTTP baseline)
 
 ---
 
