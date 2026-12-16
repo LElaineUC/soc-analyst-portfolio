@@ -22,6 +22,8 @@ Six recorded Windows attack logs analyzed with Hayabusa and Splunk: an ATT&CK co
 * CompTIA Security+ (SY0-701), Nov 2026
 * Certified SOC Analyst Examination Certificate, TCL Cyber Ledger (Score: 960/1000)
 * SkillFront ISO/IEC 27001 Information Security Associate™
+* Securiti PrivacyOps
+* Securiti Data Security Posture Management (DSPM)
 * Cisco Networking Academy: Endpoint Security
 * Cisco Networking Academy: Cyber Defense Analyst Career Path
 * Cisco Networking Academy: Computer Hardware Basics; Hardware & Upgrade Support
