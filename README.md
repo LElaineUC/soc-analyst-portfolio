@@ -10,6 +10,13 @@ I hold CompTIA Security+ and have completed the Google Cybersecurity and Cisco C
 
 ---
 
+## Featured: Detection Engineering Lab (in progress)
+
+Recorded Windows attack logs analysed with Hayabusa and Splunk: an ATT&CK coverage matrix, four ticket-style investigation write-ups, and a Sigma/SPL detection with its limitations documented.
+
+[View the repository](https://github.com/LElaineUC/detection-engineering-lab)
+
+
 ## Certifications
 
 * CompTIA Security+ (SY0-701), Nov 2026
