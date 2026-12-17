@@ -19,7 +19,7 @@ Six recorded Windows attack logs analyzed with Hayabusa and Splunk: an ATT&CK co
 
 ## Certifications
 
-* CompTIA Security+ (SY0-701), Nov 2026
+* CompTIA Security+ (SY0-701)
 * Certified SOC Analyst Examination Certificate, TCL Cyber Ledger (Score: 960/1000)
 * Certified Network Security Practitioner Examination Certificate, TCL Cyber Ledger (950/1000)
 * Level 1 Cybersecurity Professional, Department of Information and Communications Technology Cybersecurity Professionals Portal (PCPR) 
