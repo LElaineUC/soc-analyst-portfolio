@@ -21,6 +21,8 @@ Six recorded Windows attack logs analyzed with Hayabusa and Splunk: an ATT&CK co
 
 * CompTIA Security+ (SY0-701), Nov 2026
 * Certified SOC Analyst Examination Certificate, TCL Cyber Ledger (Score: 960/1000)
+* Certified Network Security Practitioner Examination Certificate, TCL Cyber Ledger (950/1000)
+* Level 1 Cybersecurity Professional, Department of Information and Communications Technology Cybersecurity Professionals Portal (PCPR) 
 * SkillFront ISO/IEC 27001 Information Security Associate™
 * Securiti PrivacyOps
 * Securiti Data Security Posture Management (DSPM)
@@ -52,8 +54,7 @@ Six recorded Windows attack logs analyzed with Hayabusa and Splunk: an ATT&CK co
    Wrote a Tier 1 account-takeover playbook and a simulated incident ticket (`INC-2026-0842`): enriched a Tor exit IP in AbuseIPDB and VirusTotal, documented containment and a Tier 2 handoff, and summarized RA 10173, HIPAA, and NIST SP 800-61 Rev. 3 breach-assessment considerations.
 
 6. **[06 - Failed-Logon Log Parsing & IOC Enrichment (Python)](./06-log-parsing-ioc-enrichment/README.md)**
-   Built a Python tool (developed with AI assistance) that parses authentication logs with regex, flags brute-force and password-spraying sources with a 60-second sliding window, enriches IPs through a public geolocation API and the Tor exit list, and generates Markdown tickets, with a documented, human-reviewed AI-assisted drafting step.
-
+   Automated failed-logon triage with a Python script (AI-assisted development, tested and documented by me): regex log parsing, 60-second sliding-window detection of brute-force and password-spraying sources, IP enrichment via a geolocation API and the Tor exit list, and auto-generated Markdown tickets.
 ---
 
 ## Tools Used in These Projects
